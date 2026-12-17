@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"  type="text/css" href="{% static 'css/style.css' %}">
+    <title>SIG santé Thiès</title>
+</head>
+<body>
+     <nav class = "navbar">
+         <img src ="{%static 'images/LOGO UIDT.jpg' %}" alt="logo du SIG Santé Thiès" class="image">
+        <ul>
+           
+            <li><a href="{% url 'etablissement_list' %}">Liste des Etablissements</a></li>
+        </ul>
+    </nav>
+
+    
+        <h1>Bienvenue sur le SIG santé de Thiès</h1>
+        <p>Cette application vous permet de visualiser les établissements de santé dans la région de Thiès.</p>
+        <a href="{% url 'etablissement_list' %}">Voir la liste des établissements</a>
+       
+    </body>
+    </html>
