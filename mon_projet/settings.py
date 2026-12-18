@@ -27,7 +27,7 @@ GDAL_LIBRARY_PATH = r'C:/OSGeo4W/bin/gdal309.dll'
 GEOS_LIBRARY_PATH = r'C:/OSGeo4W/bin/geos_c.dll'
 #environnement variable pour le chemin de la librairie
 os.environ['GDAL_DATA'] = r'C:/OSGeo4W/apps/share/gdal'
-os.environ['PROJ_LIB'] = r'C:OSGeo4W/share/proj'
+os.environ['PROJ_LIB'] = r'C:/OSGeo4W/share/proj'
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/

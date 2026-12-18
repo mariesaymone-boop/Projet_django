@@ -13,15 +13,15 @@ class Etablissement(models.Model):
     categorie = models.ForeignKey(Categorie, on_delete = models.PROTECT)
 
     geom = models.PointField(srid = 4326, null = True, blank = True)
-    commune = models.ForeignKey('Commune', on_delete = models.PROTECT)
+    commune = models.ForeignKey('Commune', on_delete = models.PROTECT, related_name='etablissements', null = True, blank = True)
 
 
 class Commune(models.Model):
     nom = models.CharField(max_length = 180)
     poly = models.PolygonField(srid = 4326, null = True, blank = True)
     class Meta:
-            ordering = ['nom']
+        ordering = ['nom']
 
     def __str__(self):
-      return f"{self.nom} ({self.categorie.nom})"
+      return f"{self.nom} "
        
