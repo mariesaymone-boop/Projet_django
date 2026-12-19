@@ -1,0 +1,34 @@
+
+{%extends 'base.html'%}
+{%load static%}
+{% load leaflet_tags %}
+{%block title%}<title>Voir la carte </title> {%endblock%} 
+{%block head%}
+{% leaflet_js %}
+{% leaflet_css %} 
+<style>
+    #map {
+        width: 100%;
+        height: 1000px;
+    }
+</style>
+{%endblock%}
+{%block content%}
+<script src="{% static 'js/carte.js' %}"></script>
+
+<div class = "container">
+    <h1>Carte des établissements sanitaires dans la région de THIES</h1>
+   <div id="map">
+    {% leaflet_map "yourmap" %}
+    </div>
+    </div>
+{%endblock%}
+{% load static %}
+
+ 
+
+    
+
+    
+      
+    

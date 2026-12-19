@@ -96,4 +96,8 @@ li:hover {
                 font-size: 22px;
             }
         }
+#map {
+    width: 100%;
+    height: 800px;
+}
    
